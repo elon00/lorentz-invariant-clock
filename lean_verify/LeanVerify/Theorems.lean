@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lorentz_invariant_clock_reentrancy_blocked
+#print axioms lorentz_invariant_clock_underpaid_rejected
+#print axioms lorentz_invariant_clock_zero_owner_rejected
+#print axioms lorentz_invariant_clock_mint_preserves_cap
+#print axioms lorentz_invariant_clock_mint_conserves_supply_diff
+end LeanVerify
